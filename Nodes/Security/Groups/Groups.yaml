@@ -1,0 +1,37 @@
+Name: Groups
+Id: g=33ac98afcbbcd645bc8146197074cc43
+Type: GroupsCategoryFolder
+Children:
+- Name: GOI_Admin
+  Id: g=4faf435da9c39b45698f44482e61ce3a
+  Type: GroupType
+- Name: GOI_Editor
+  Id: g=5bb02493dc580c22d549ef45b5aa7fd2
+  Type: GroupType
+- Name: GOI_Viewer
+  Id: g=6bf76ffc227a1b343322688f31b000b3
+  Type: GroupType
+- Name: GOI_Maintenance
+  Id: g=319b949fe8c5c43ad2a480c066c56b96
+  Type: GroupType
+- Name: GOI_Operator
+  Id: g=3a664804c250aea51701b31d23958714
+  Type: GroupType
+- Name: GOI_Line1_Maintenance
+  Id: g=a9b0a060dd363c3c3f085e1ebe4e15d0
+  Type: GroupType
+- Name: GOI_Line1_Operator
+  Id: g=a0a93f286a15cde84c084d27e6348828
+  Type: GroupType
+- Name: GOI_Line2_Maintenance
+  Id: g=fb024a0833f4d46549404676d353e85d
+  Type: GroupType
+- Name: GOI_Line2_Operator
+  Id: g=7d4c4af1eb2a6266d6114ef8f6850b19
+  Type: GroupType
+- Name: GOI_Line3_Maintenance
+  Id: g=41d882456914001bb2b48b936bf30c2d
+  Type: GroupType
+- Name: GOI_Line3_Operator
+  Id: g=8f7a79222fc1fead9349174c70722d2d
+  Type: GroupType

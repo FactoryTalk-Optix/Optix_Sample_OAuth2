@@ -1,0 +1,6 @@
+Name: UITypes
+Type: FolderType
+Children:
+- File: Screens/Screens.yaml
+- File: Components/Components.yaml
+- File: Dialogs/Dialogs.yaml
