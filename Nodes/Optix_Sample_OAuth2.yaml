@@ -35,7 +35,7 @@ Children:
   - Name: Issuer
     Type: BaseDataVariableType
     DataType: ResourceUri
-    Value: "https://127.0.0.1:8443/realms/optixdemo"
+    Value: "https://keycloak.ftoptixdemo.oauth2/realms/optixdemo"
   - Name: AuthorizationPath
     Type: BaseDataVariableType
     DataType: String
@@ -55,7 +55,7 @@ Children:
   - Name: RedirectURI
     Type: BaseDataVariableType
     DataType: String
-    Value: "ftoptix://redirect"
+    Value: "https://localhost/oauth2callback"
   - Name: NameClaim
     Type: BaseDataVariableType
     DataType: String
@@ -67,7 +67,14 @@ Children:
   - Name: Domain
     Type: BaseDataVariableType
     DataType: ResourceUri
-    Value: "127.0.0.1:8443"
+    Value: "keycloak.ftoptixdemo.oauth2"
+  - Name: LogoutPath
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "/realms/optixdemo/protocol/openid-connect/logout"
+  - Name: AuthorizationFlow
+    Type: BaseDataVariableType
+    DataType: OAuth2AuthorizationFlow
 - Name: PasswordPolicy
   Type: PasswordPolicy
   Children:

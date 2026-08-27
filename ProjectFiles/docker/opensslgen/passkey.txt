@@ -1,2 +1,0 @@
-server-key.pem -> none
-ca-key.pem -> password: abcd1234!

@@ -1,0 +1,26 @@
+# ===============================================================
+#  Caddyfile - TLS with certificates issued by the local CA
+# ===============================================================
+#  NOTE: for names that are not publicly routable, Caddy uses its
+#  own internal CA by default. The ACME issuer must therefore be
+#  forced inside the site block, not in the global options.
+# ===============================================================
+
+{
+	email admin@ftoptixdemo.oauth2
+}
+
+(stepca) {
+	tls {
+		issuer acme {
+			dir https://step-ca:9000/acme/acme/directory
+			trusted_roots /certs/root_ca.crt
+			email admin@ftoptixdemo.oauth2
+		}
+	}
+}
+
+{$KC_HOST} {
+	import stepca
+	reverse_proxy keycloak:8080
+}

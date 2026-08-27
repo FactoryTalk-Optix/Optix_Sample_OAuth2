@@ -1,0 +1,15 @@
+# ===============================================================
+#  Demo stack configuration
+#  Can be modified before the first "docker compose up -d"
+# ===============================================================
+
+# Keycloak host name. It must match the entry added to the Windows
+# hosts file (see README.md).
+KC_HOST=keycloak.ftoptixdemo.oauth2
+
+# Name of the Certification Authority (shown as Issuer)
+CA_NAME=FactoryTalkOptix OAuth2 Demo Test CA
+
+# Keycloak administrator credentials
+KC_ADMIN=admin
+KC_ADMIN_PASSWORD=admin

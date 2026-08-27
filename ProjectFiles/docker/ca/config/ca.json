@@ -1,0 +1,56 @@
+{
+  "root": "/home/step/certs/root_ca.crt",
+  "federatedRoots": null,
+  "crt": "/home/step/certs/intermediate_ca.crt",
+  "key": "/home/step/secrets/intermediate_ca_key",
+  "address": ":9000",
+  "insecureAddress": "",
+  "dnsNames": [
+    "localhost",
+    "step-ca"
+  ],
+  "logger": {
+    "format": "text"
+  },
+  "db": {
+    "type": "badgerv2",
+    "dataSource": "/home/step/db",
+    "badgerFileLoadingMode": ""
+  },
+  "authority": {
+    "provisioners": [
+      {
+        "type": "JWK",
+        "name": "admin",
+        "key": {
+          "use": "sig",
+          "kty": "EC",
+          "kid": "XtaDYwdu8KDNBNDebWqy1abtrsc_nm5CkjydF5xvBcc",
+          "crv": "P-256",
+          "alg": "ES256",
+          "x": "x2eXN8RcxvSgnF6mRWWYBtcmTcC3dKmKNOti62a7F5w",
+          "y": "TP9Lz84C_zLgX1mM-NvbyzU4ZdZzhQtcScjfmPV1f8U"
+        },
+        "encryptedKey": "eyJhbGciOiJQQkVTMi1IUzI1NitBMTI4S1ciLCJjdHkiOiJqd2sranNvbiIsImVuYyI6IkEyNTZHQ00iLCJwMmMiOjYwMDAwMCwicDJzIjoiMGk5Rl8xb0NVTVZ4bFVuNFh6cUhIQSJ9.ylq4wWfIqhHLtVvW4acVhzBS-qQ870hwgnpFNMyiKmA3FsmsxhdLxw.BSAc0nIHn4m0Bu_n.bWd1OZOMKolfgki0VyOk7C67RtiCiNoEw824ml40iIp0n1gHkkRPaJjAnSdgvP5z9-r3NK_rlNK492xOGHZPPq5m-krP7pgDUbYpl3hdlNaJR-kliUUf5y58rzcaP98-yHJ9C0GOdKt77cS7t3D-GXodhi-SwxQnurVmKbCpAzyq-ioQeJJctKFxfgIaUEyd4t6jfQWed9aMzrFsnnS_UbqWBPz3PUHWi7A7iX9j4ttmRAfofsTzQ1KWeR3PuoKy45WTWibQMEwEG9T4R-PvdkZ1TJvQQgZ3aDZLrjQFVbsKEZIsJA7QPaKAHNrocSWT2os7bjqQH0nAu7Hoa-s.qHslW3k3JKG2hE4NnV87ow"
+      },
+      {
+        "type": "ACME",
+        "name": "acme"
+      }
+    ],
+    "claims": {
+      "minTLSCertDuration": "5m",
+      "maxTLSCertDuration": "8760h",
+      "defaultTLSCertDuration": "2160h"
+    }
+  },
+  "tls": {
+    "cipherSuites": [
+      "TLS_ECDHE_ECDSA_WITH_CHACHA20_POLY1305_SHA256",
+      "TLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256"
+    ],
+    "minVersion": 1.2,
+    "maxVersion": 1.3,
+    "renegotiation": false
+  }
+}

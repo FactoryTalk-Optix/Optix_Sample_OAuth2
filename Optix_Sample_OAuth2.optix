@@ -58,15 +58,23 @@ Project:
    Uri: 'urn:FTOptix:NetLogic'
    Module: FTOptix.NetLogic
    Version: 4.0
+  17:
+   Uri: 'urn:FTOptix:WebUI'
+   Module: FTOptix.WebUI
+   Version: 2.0
+  18:
+   Uri: 'urn:FTOptix:WebUI:Net'
+   Module: FTOptix.WebUI.Net
+   Version: 2.0
  Statistics:
-  TotalNodeCount: 1048
-  Objects: 262
-  ObjectTypes: 13
-  Variables: 768
+  TotalNodeCount: 1238
+  Objects: 294
+  ObjectTypes: 14
+  Variables: 925
   VariableTypes: 0
   DataTypes: 0
   Methods: 5
-  References: 19
+  References: 20
   ReferenceTypes: 0
   Files: 27
  Nodes:
